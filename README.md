@@ -1,2 +1,13 @@
-# Internal-Operations-Command-Center
- building an internal Operations Command Center for a SaaS support team. The dashboard must help the team quickly identify:  Which tickets are most urgent, Which tickets are breaching SLA, Which customers need escalation first, Which support agents are overloaded
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.

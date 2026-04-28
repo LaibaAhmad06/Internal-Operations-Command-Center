@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    height: 100%;
+  }
+}
+
+@layer components {
+  .select-sm {
+    @apply text-xs px-2.5 py-1.5 border border-gray-200 rounded-lg bg-white text-gray-700 cursor-pointer focus:outline-none focus:ring-1 focus:ring-blue-300;
+  }
+}
